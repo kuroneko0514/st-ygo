@@ -12,9 +12,9 @@
       "sha256": "4c5b9b568931e48b3dfab4cf9077a880e46a9d2bb010bf3bfa022fda087f4f51"
     },
     {
-      "path": "config.0.1.16.c5943c62a0ed4cb0.js",
-      "bytes": 1151,
-      "sha256": "c5943c62a0ed4cb0b3cec34ded1b77f0a60d980c27ce1848319d2e7a7028c607"
+      "path": "config.0.1.16.d6814fa95c8ef9c7.js",
+      "bytes": 1312,
+      "sha256": "d6814fa95c8ef9c76186fb4a8c16de24e697faafdcbb5914928a4ef7b10ca8b9"
     },
     {
       "path": "game/217.2a4b12c45413f048.js",
@@ -57,14 +57,14 @@
       "sha256": "3953445fb8080a5c234639a3e8414bbf2ba1a74c9f0aeac639f79840d50449ce"
     },
     {
-      "path": "game/game.eaa8c885c41779b6.js",
-      "bytes": 3869,
-      "sha256": "74bafb1c506505716db0b2782a127de7bb277ea8f985f126cfa6d44abe650a7b"
+      "path": "game/game.24ac5ca7dcf74c30.js",
+      "bytes": 3871,
+      "sha256": "24ac5ca7dcf74c3040dec410772175c2eeb328c247a61fb36278a662dcb3b0b0"
     },
     {
       "path": "game/index.html",
       "bytes": 528,
-      "sha256": "e8c7b8825b61a281fdbb61c1fc167f210fd54ea4f387d27126dcb3e248fa727e"
+      "sha256": "528cb803b724d7490cae9a324928153674585ac85951e707f1ccd023ea89ff0b"
     },
     {
       "path": "game/protectors/017bad0384771da0.png",
@@ -1437,14 +1437,14 @@
       "sha256": "4a22648b15164038df256c8bb6166a2efb395adcd3a890248c0c79f8c2ffb932"
     },
     {
-      "path": "index.0.1.16.47ecfb85bb5e9255.js",
+      "path": "index.0.1.16.2fde41f26226836d.js",
       "bytes": 7944,
-      "sha256": "47ecfb85bb5e9255f05a0d0c7c1e8cc6f70b2e0557c590523d82310d88c28bb5"
+      "sha256": "2fde41f26226836dcf97c9d6f11d31de142788d36185132891ae0a4018cf94ab"
     },
     {
       "path": "manifest.json",
       "bytes": 491,
-      "sha256": "26fb64c1d14082639cdef4a0d11cd5449ccb584f4f61b9ffacde338a828c7dc3"
+      "sha256": "cf8dad7613dcdde0b1f1ba6bd8af80c0026b259a568a5e8ffdb8398651dd11d9"
     },
     {
       "path": "notices/dotnet-runtime-MIT.txt",
@@ -1558,8 +1558,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6924,
-      "sha256": "c9032ce167234d1548adaae36357625fbfcc6eb4cc3322a4f050f1906691450e"
+      "bytes": 6926,
+      "sha256": "38e4622792730d44965a7696fddfcf4c2e0edb7d0d31ab750707d7b8ea3d77ba"
     },
     {
       "path": "style.css",
