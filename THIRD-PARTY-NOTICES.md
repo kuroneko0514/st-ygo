@@ -1,6 +1,6 @@
 # Third-party notices
 
-Game frontend derived from MDPro3 and the maintained local browser port. Media and rules are loaded from the pinned resource release. Original credits and collected license texts are retained in notices/. This inventory covers actual production bundle modules, not every development dependency.
+Game frontend derived from MDPro3 and the maintained local browser port. Opponent AI runs natively via 85 lazy-loaded TypeScript Pilots with zero WindBot or .NET WASM runtime. Media and rules are loaded from the pinned resource release. Original credits and collected license texts are retained in notices/. This inventory covers actual production bundle modules, not every development dependency.
 
 | Package | Version | Declared license |
 | --- | --- | --- |

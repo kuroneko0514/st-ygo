@@ -1,8 +1,10 @@
 {
   "schema": "mdpro3-extension-build-1",
-  "extensionVersion": "0.1.16",
-  "programVersion": "mdpro3-w10-1",
-  "resourceVersion": "w14-graves-e8ad35a1baf58f7a2ddebf5f",
+  "extensionVersion": "0.1.18",
+  "programVersion": "mdpro3-w14-pilot85",
+  "resourceVersion": "w15-ktx2-90b1181e79ca459165add3c5",
+  "aiRuntime": "ts-pilot",
+  "pilotChunks": 86,
   "hostBaseline": {
     "version": "1.18.0",
     "commit": "51ad27fb86d39a3daca3adaa970375c9670c12df"
