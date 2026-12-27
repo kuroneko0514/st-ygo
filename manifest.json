@@ -2,11 +2,11 @@
   "display_name": "MDPro3 决斗",
   "loading_order": 100,
   "dependencies": [],
-  "js": "index.0.1.18.a8a4a70c2431c85c.js",
+  "js": "index.0.1.19.073ac5f1fbb91343.js",
   "css": "style.css",
   "author": "CloudXu",
   "homePage": "https://github.com/kuroneko0514/st-ygo",
-  "version": "0.1.18",
+  "version": "0.1.19",
   "auto_update": false,
   "minimum_client_version": "1.18.0",
   "hooks": {
