@@ -1,6 +1,6 @@
 {
   "schema": "mdpro3-extension-build-1",
-  "extensionVersion": "0.1.23",
+  "extensionVersion": "0.1.24",
   "programVersion": "mdpro3-w14-pilot85",
   "resourceVersion": "w15-ktx2-90b1181e79ca459165add3c5",
   "aiRuntime": "ts-pilot",
