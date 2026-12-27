@@ -14,7 +14,7 @@
     {
       "path": "build-info.json",
       "bytes": 703,
-      "sha256": "d1c24e31c5b3875048d00e6f8bc35413d7f1746fb11dd589227d6faca57af325"
+      "sha256": "d24a5f55dfd6c6015f1d0a7bcb79c432a17619caefbfc1d5d7842ab1a5f8055e"
     },
     {
       "path": "capability-contract.json",
@@ -52,9 +52,9 @@
       "sha256": "7c4514e09faaf0ea8b4cbffa8dd1593d01f28a6a696b86cb952b0c849b221604"
     },
     {
-      "path": "game/607.cff7ba9b5525c299.js",
+      "path": "game/607.cd782f5012e4a69a.js",
       "bytes": 18001470,
-      "sha256": "4e186a527f96f6557d6416b48d3dbabc590c4f948ec7c25671dca583218a9463"
+      "sha256": "47c37814920bb952a240c8f979041a2f85b8932a2654302c5ca654d6edeca93d"
     },
     {
       "path": "game/893.69b57106a9e52940.js",
@@ -77,14 +77,14 @@
       "sha256": "ddaf51c9ab209cc733ffd6ddf0e87486781f43c43da5890626e400c19bd76b2f"
     },
     {
-      "path": "game/game.03ffce29e4d99add.js",
+      "path": "game/game.9bb7a4af25cda1b2.js",
       "bytes": 7265,
-      "sha256": "5639ea8a610645720955e72e29f9366085b0182a80389578291ecdab8baa2b59"
+      "sha256": "aa604bc18d4ae82f664028c3f2ae7c41f58b885b0fb7bcb39678de5b4def0071"
     },
     {
       "path": "game/index.html",
       "bytes": 528,
-      "sha256": "114a1cafcaa0b9adcfaaecbe2ddce0d602ff91321233cf598f123ecd11d61ddb"
+      "sha256": "dceae691af215901c012c0ed68c43ccc4cb686e09572cb07c20f12fd8da1384a"
     },
     {
       "path": "game/pilot.1053.5c65c80ec108.mjs",
@@ -667,14 +667,14 @@
       "sha256": "b8be5a5b64a0094824a2ce74e28cb671281c9c0a89dc22a1f62915ea05ab9dc7"
     },
     {
-      "path": "index.0.1.22.23809c1e7e3b7ab1.js",
-      "bytes": 15709,
-      "sha256": "9cc7ca58851ad4774aaaf478377a6df0f76a6a15be97b83ad60d4f7967db639c"
+      "path": "index.0.1.23.63cf7848618a77fc.js",
+      "bytes": 15741,
+      "sha256": "f2d6e8a8bf5821c1c718970260b494a1586d1adf3658b515699f2c475f40a1a4"
     },
     {
       "path": "manifest.json",
       "bytes": 491,
-      "sha256": "471fb64d2e49018aa069e792581cd7a3e85b85266cfb409c13b8580f676b8939"
+      "sha256": "6a1d3ddf4b91be03379236d8075430328ccb659d744d977c580252eac5f8233c"
     },
     {
       "path": "notices/npm/@esotericsoftware/spine-core/LICENSE",
@@ -753,8 +753,8 @@
     },
     {
       "path": "ygo-duel-card.regex.json",
-      "bytes": 80348,
-      "sha256": "906031e873146492c9f8498b97767050118d46e86b9c4af9b20ff9380f93a613"
+      "bytes": 80562,
+      "sha256": "1c9247701efb873e6ab416888226de411b58f2f0fe2b2cb9e561b5b6b7f0bf59"
     }
   ]
 }
