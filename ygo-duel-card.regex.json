@@ -11,7 +11,7 @@
   "markdownOnly": true,
   "promptOnly": false,
   "runOnEdit": true,
-  "substituteRegex": 1,
+  "substituteRegex": 0,
   "minDepth": null,
   "maxDepth": null
 }
