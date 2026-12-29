@@ -27,9 +27,19 @@
       "sha256": "4c5b9b568931e48b3dfab4cf9077a880e46a9d2bb010bf3bfa022fda087f4f51"
     },
     {
+      "path": "game/10.54626dd436e4ec84.js",
+      "bytes": 94241,
+      "sha256": "deb6406db52d6aeda123e7ff7a78cffa5a6f9fd3dc18f40133b94d2da4f5431d"
+    },
+    {
       "path": "game/142.244061f7f21a5e7d.js",
       "bytes": 59566,
       "sha256": "2c1cb873202561719517db2348eae22fe6d95ab00f629bf3f71d5b7fc04704e4"
+    },
+    {
+      "path": "game/415.33f5e5cb3fae1667.js",
+      "bytes": 18113711,
+      "sha256": "39a68d243ed6582fd87e53fb7e8cc6604ddf10e568e62a4c19c571ea49e58d2e"
     },
     {
       "path": "game/468.0655fc4af0204905.js",
@@ -42,11 +52,6 @@
       "sha256": "292eec558524aec7eaa52c03bdc5c86b00115300c332add2671fee5696a0c844"
     },
     {
-      "path": "game/497.b24f990640ea970e.js",
-      "bytes": 88559,
-      "sha256": "a1ae06c231ab3f6b9f8e1a41547672a8216112a269ce2102f0f488c92ee90253"
-    },
-    {
       "path": "game/578.8a3a60f6804a7b65.js",
       "bytes": 676584,
       "sha256": "93eed51dd0b5aedb900d13a323783182f0ab4288a1ded0e57598be5aa90937e2"
@@ -57,14 +62,9 @@
       "sha256": "7c4514e09faaf0ea8b4cbffa8dd1593d01f28a6a696b86cb952b0c849b221604"
     },
     {
-      "path": "game/893.fc6f31d3ef00fc12.js",
-      "bytes": 275617,
-      "sha256": "85b050823fdf666391be777f4a4246bdac3480a5bdd1c7aa351ee5b4afb5bdfd"
-    },
-    {
-      "path": "game/922.bdd32e5675d8d54d.js",
-      "bytes": 18022826,
-      "sha256": "4e85eff6b21f5342fe8c2f51c615d8bd80aaab2494fbb4fc6e42898ee39ca149"
+      "path": "game/893.3a97bd467f6a3295.js",
+      "bytes": 277513,
+      "sha256": "1cf825031b2027f2f7ffb9b91df4d7116a660546d2cc31a7e9045fbb8b1855d0"
     },
     {
       "path": "game/basis/basis_transcoder.js",
@@ -77,19 +77,19 @@
       "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
     },
     {
-      "path": "game/duel-worker.f22799820fe2966b.mjs",
-      "bytes": 1349672,
-      "sha256": "ddaf51c9ab209cc733ffd6ddf0e87486781f43c43da5890626e400c19bd76b2f"
+      "path": "game/duel-worker.86e94a2dc57cdf27.mjs",
+      "bytes": 1355156,
+      "sha256": "4071e6b8624550f1d8c6543a7a306448294c69b442019d10c619dc75a36d5fb1"
     },
     {
-      "path": "game/game.3149efed5bf7d421.js",
-      "bytes": 7265,
-      "sha256": "b03dbfc6fd9058162b805911a729754bd554f27cc47a36c7a0ceba31e4ef772e"
+      "path": "game/game.6e663082b0a8aaa4.js",
+      "bytes": 7264,
+      "sha256": "c8ca5e51263afb1cf62679f61d1efb37969a48dc44f85bfdffaabbc737062e42"
     },
     {
       "path": "game/index.html",
-      "bytes": 527,
-      "sha256": "29cbf9a383a79ea14f6cf17f5b01e34c3a65267b785b7e7493e51d61f7e582f5"
+      "bytes": 1856,
+      "sha256": "c7e9ff81f4d67234e37a8847c60895c351a3e2a96b7ca1db6c98f79f52e54d2c"
     },
     {
       "path": "game/pilot.1053.5c65c80ec108.mjs",
@@ -672,14 +672,14 @@
       "sha256": "b8be5a5b64a0094824a2ce74e28cb671281c9c0a89dc22a1f62915ea05ab9dc7"
     },
     {
-      "path": "index.1.0.0.a7090c46a6c2284a.js",
-      "bytes": 16667,
-      "sha256": "bdd071d8fae070d1f9a8ecb410bbf3eec50aa60ea5ef9761f0015b2e5be140f4"
+      "path": "index.1.0.0.3f61cc7da519eae9.js",
+      "bytes": 20584,
+      "sha256": "78eb502d0d1d58654a8a48ec6ff9bf4ec7c4f38856a96d803b24b7c991c596ec"
     },
     {
       "path": "manifest.json",
       "bytes": 512,
-      "sha256": "0fac916e1751fb3f998930e5ce311205fb1c0df12995fedd35d6842a299c0901"
+      "sha256": "fa71a6fa311576617cc302c8e65095fa2bd671ba0eea483ddb4052a743ef82c9"
     },
     {
       "path": "notices/npm/@esotericsoftware/spine-core/LICENSE",
