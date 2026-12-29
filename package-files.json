@@ -32,14 +32,14 @@
       "sha256": "deb6406db52d6aeda123e7ff7a78cffa5a6f9fd3dc18f40133b94d2da4f5431d"
     },
     {
+      "path": "game/121.d9817a1e8065485a.js",
+      "bytes": 17975652,
+      "sha256": "24e5b3d5587d40e3e38a1a144376f2bb1d314c345a8cfd1bef34a9da4bd7581f"
+    },
+    {
       "path": "game/142.244061f7f21a5e7d.js",
       "bytes": 59566,
       "sha256": "2c1cb873202561719517db2348eae22fe6d95ab00f629bf3f71d5b7fc04704e4"
-    },
-    {
-      "path": "game/415.33f5e5cb3fae1667.js",
-      "bytes": 18113711,
-      "sha256": "39a68d243ed6582fd87e53fb7e8cc6604ddf10e568e62a4c19c571ea49e58d2e"
     },
     {
       "path": "game/468.0655fc4af0204905.js",
@@ -62,9 +62,9 @@
       "sha256": "7c4514e09faaf0ea8b4cbffa8dd1593d01f28a6a696b86cb952b0c849b221604"
     },
     {
-      "path": "game/893.3a97bd467f6a3295.js",
-      "bytes": 277513,
-      "sha256": "1cf825031b2027f2f7ffb9b91df4d7116a660546d2cc31a7e9045fbb8b1855d0"
+      "path": "game/893.be0e190d93c9fcec.js",
+      "bytes": 277574,
+      "sha256": "b7b3d79a9f2929ae20b524b34184698728d9967ce6b2a505f9b327d160650085"
     },
     {
       "path": "game/basis/basis_transcoder.js",
@@ -77,19 +77,24 @@
       "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
     },
     {
-      "path": "game/duel-worker.86e94a2dc57cdf27.mjs",
-      "bytes": 1355156,
-      "sha256": "4071e6b8624550f1d8c6543a7a306448294c69b442019d10c619dc75a36d5fb1"
+      "path": "game/duel-worker.37653c54f137faeb.mjs",
+      "bytes": 1355207,
+      "sha256": "f62122235b314443e649f117dec20f787d137d10b5f50574eb2a3a70bb4529f8"
     },
     {
-      "path": "game/game.6e663082b0a8aaa4.js",
-      "bytes": 7264,
-      "sha256": "c8ca5e51263afb1cf62679f61d1efb37969a48dc44f85bfdffaabbc737062e42"
+      "path": "game/field-static-uvs.a7650318cb17b6b0.js",
+      "bytes": 1143990,
+      "sha256": "6849b4e64842db5d5a83de975266bdac0624c6777f882a1c8660385869447535"
+    },
+    {
+      "path": "game/game.a68802f59658d400.js",
+      "bytes": 7310,
+      "sha256": "c3f8d074bc1b6446278397f1afd23f565506299f83cb1e5f089337bbd678a908"
     },
     {
       "path": "game/index.html",
       "bytes": 1856,
-      "sha256": "c7e9ff81f4d67234e37a8847c60895c351a3e2a96b7ca1db6c98f79f52e54d2c"
+      "sha256": "b86472c89f2c440308f2e4a3e7a7b22819b60c6c0f47b38cb6edefa08bf212cb"
     },
     {
       "path": "game/pilot.1053.5c65c80ec108.mjs",
@@ -587,9 +592,9 @@
       "sha256": "abf2d8c7a88c13bab5188e46d48853667fe6412c2a85a7398e8808f7e5283266"
     },
     {
-      "path": "game/shaders-field-native.53b04010e519f965.js",
-      "bytes": 15828145,
-      "sha256": "78d6655e00711cdb7ac521901254e074b280ef0a134bfb52ce67a011adf1f2e2"
+      "path": "game/shaders-field-native.94b0c611a574ee1c.js",
+      "bytes": 17140481,
+      "sha256": "603ae1254161f443687e4f51c730ee78128bccf471fe06fd755682855b07f9fc"
     },
     {
       "path": "game/shaders-grave.25f630ffac97052e.js",
@@ -672,14 +677,14 @@
       "sha256": "b8be5a5b64a0094824a2ce74e28cb671281c9c0a89dc22a1f62915ea05ab9dc7"
     },
     {
-      "path": "index.1.0.0.3f61cc7da519eae9.js",
-      "bytes": 20584,
-      "sha256": "78eb502d0d1d58654a8a48ec6ff9bf4ec7c4f38856a96d803b24b7c991c596ec"
+      "path": "index.1.0.0.b103b9877143f437.js",
+      "bytes": 20852,
+      "sha256": "b28457c3ca79de77ed3c3e718bb3d2b212866d086810c07999350245e8de50d0"
     },
     {
       "path": "manifest.json",
       "bytes": 512,
-      "sha256": "fa71a6fa311576617cc302c8e65095fa2bd671ba0eea483ddb4052a743ef82c9"
+      "sha256": "7c2fded7f9634bb568cce2fc5a57a685fe7453a04046ccd2aa4b2430c9243b96"
     },
     {
       "path": "notices/npm/@esotericsoftware/spine-core/LICENSE",
@@ -752,9 +757,9 @@
       "sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
     },
     {
-      "path": "style.1.0.0.c361b371a0f6a71b.css",
-      "bytes": 4422,
-      "sha256": "c361b371a0f6a71bc43df74b90ea1eb7b4d17da773da8ef6514e9a81f946929e"
+      "path": "style.1.0.0.37997d703f8f76c6.css",
+      "bytes": 4498,
+      "sha256": "37997d703f8f76c6f4f580a52ae714ce91dba3e277375c4ac886e03bc9a639dc"
     },
     {
       "path": "ygo-duel-card.regex.json",
