@@ -62,9 +62,9 @@
       "sha256": "2b4f96558146a6257d9496bfd452ce33f7ba2e5be1b9b25dd56da35a282f0df5"
     },
     {
-      "path": "game/995.e740509717b93db5.js",
+      "path": "game/995.67f0d83e2f787d34.js",
       "bytes": 17987913,
-      "sha256": "c4ea00bf9ab6ccf8f9c993b3966944cac38b896613b04d035c4ab7257824e4ed"
+      "sha256": "ad3ee248d1330f6457740a16825814bd8369d02afcb473472597da429189f095"
     },
     {
       "path": "game/basis/basis_transcoder.js",
@@ -77,9 +77,9 @@
       "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
     },
     {
-      "path": "game/duel-worker.edbcf89a2ec690ab.mjs",
-      "bytes": 1383716,
-      "sha256": "e911b35d0ce058f6e7ffe0acfddd822c4943091bd45b0d22bf2a21c9f3128f7a"
+      "path": "game/duel-worker.9fe77e3cf0361ee6.mjs",
+      "bytes": 1386121,
+      "sha256": "a8f1b973cae178b6d5d9858fcd5401e14b189a541e5db1564a948b744c40af02"
     },
     {
       "path": "game/field-static-tangents.18fe979306a228d6.js",
@@ -92,14 +92,14 @@
       "sha256": "6849b4e64842db5d5a83de975266bdac0624c6777f882a1c8660385869447535"
     },
     {
-      "path": "game/game.98fafb68d3bfc86d.js",
+      "path": "game/game.b9b8db0195a337e0.js",
       "bytes": 7361,
-      "sha256": "910230f2541079ce95e0c27b551d945e17333b5ce6314dc54ebcf1e8043d1747"
+      "sha256": "dfc5fe9f5d36f176d270917707e60401d0c12154201a68f8f0322e60db64572b"
     },
     {
       "path": "game/index.html",
       "bytes": 1856,
-      "sha256": "4258c3ba4d1fb7723ded49125ccc9409b82df819ff0a6f735a38c8e5970a247c"
+      "sha256": "439ba14bdc4f77cb51ea4e01bb2ba232e35720bb5c206d600f8f2ace3f45f5da"
     },
     {
       "path": "game/pilot.1053.38bc9f6a3658.mjs",
@@ -267,9 +267,9 @@
       "sha256": "69af4f39ef0d65d0b2be75d7eb007025245f65081662737733dc90188b4860a7"
     },
     {
-      "path": "game/pilot.4064.1f96f27ebab5.mjs",
-      "bytes": 69388,
-      "sha256": "142dc0d610d72508d708ba304eb49a19bf07ce3dd5faf3cd1905b529b8caac5b"
+      "path": "game/pilot.4064.140396154b84.mjs",
+      "bytes": 76583,
+      "sha256": "82a09698675f9e03bf898f13b7f822e874fd062c2f9021025b9c15273de962aa"
     },
     {
       "path": "game/pilot.4078.ab67508ab46c.mjs",
@@ -292,9 +292,9 @@
       "sha256": "77cf2b94abd7f64edf6951ef865eebee29d5997311b65a98afb7129c49f24697"
     },
     {
-      "path": "game/pilot.4308.0fe356eb9d53.mjs",
-      "bytes": 79016,
-      "sha256": "ebf24426c4e30be7aa18e125fd613df0c67adba41b0ceba0c4fc79c68118f6b5"
+      "path": "game/pilot.4308.8148ae82d0d5.mjs",
+      "bytes": 79551,
+      "sha256": "0c4fef57980dbc1135eed29e86f5259f9d16210d80631636cb58a07c6a029120"
     },
     {
       "path": "game/pilot.4341.a7adfbd0a98e.mjs",
@@ -302,9 +302,9 @@
       "sha256": "6798e7be8cb7f32729221ca55c7978f178613f21569b9b03e28d36311d560791"
     },
     {
-      "path": "game/pilot.4359.82e448d9f611.mjs",
-      "bytes": 112374,
-      "sha256": "0dd290ed462ef190814b8ea9796a6fc9f258c63747fa0a8b6cad3bdce68446a1"
+      "path": "game/pilot.4359.6865636de022.mjs",
+      "bytes": 112762,
+      "sha256": "66c4ab1fb87d7ad119d4e26ea1a0aa4f59be9a4698363abbd7ad6b400b852f90"
     },
     {
       "path": "game/pilot.4681.98f9160bb5cc.mjs",
@@ -317,9 +317,9 @@
       "sha256": "2ee30d91a331162de91fd26d47f03c396f836a5a2c145c0ddd30903468df7654"
     },
     {
-      "path": "game/pilot.515.0d13ff87ab40.mjs",
-      "bytes": 77321,
-      "sha256": "b0fe3d96335e3b08cf7348bcd4db80f77d3774beb70a267beca10693c8a3a837"
+      "path": "game/pilot.515.bef1be1bb677.mjs",
+      "bytes": 79217,
+      "sha256": "a12f6153e11b4ef82c656ca48b887c792da44023700e3d895d1a70fd6234fca9"
     },
     {
       "path": "game/pilot.5178.d7ebd4c70398.mjs",
@@ -387,14 +387,14 @@
       "sha256": "c8439326ed0cc7f225e807a2563568075ddbae912b749ad3ca692548cf083ea5"
     },
     {
-      "path": "game/pilot.6545.da1590ff6587.mjs",
-      "bytes": 93167,
-      "sha256": "a00ac763d56f32179408702e61efd49a4d220233504fdb3c3838429e572b04b9"
+      "path": "game/pilot.6545.fe6ce5c18202.mjs",
+      "bytes": 93537,
+      "sha256": "ab13b51d22319326390a68febf746fe308b2f6f916c48b5664deab3c6fff1b89"
     },
     {
-      "path": "game/pilot.6716.4343e7518672.mjs",
-      "bytes": 54673,
-      "sha256": "bffbe57db5d9c1ca57b176f6d8da4c83e642e1833ca58a2210925c720b6ddac2"
+      "path": "game/pilot.6716.194318384330.mjs",
+      "bytes": 55802,
+      "sha256": "d78843f091268ff8b6a0d15b6f44f01ecee5daa861f3aeb828c3e673441bf8d2"
     },
     {
       "path": "game/pilot.7020.eceb2cee4ffa.mjs",
@@ -412,9 +412,9 @@
       "sha256": "a93779366483b7f9665b2e9054a117479e50d3a708c683cd83f84aeb8e82fcee"
     },
     {
-      "path": "game/pilot.7348.3bc3f832f267.mjs",
-      "bytes": 82769,
-      "sha256": "2bd69b413785e7335bfe982b44c3b1216f1e43e65a6634ecb5ef6793bcce1713"
+      "path": "game/pilot.7348.145a97893e38.mjs",
+      "bytes": 83216,
+      "sha256": "004b28c0b39a741f8585df2f27bc7b55ea8f9a190bd58511c0734bca0ba09b7e"
     },
     {
       "path": "game/pilot.7359.3af19bb84be5.mjs",
@@ -432,14 +432,14 @@
       "sha256": "9f3e66a2b930ff5d6ba1c6908394423dbfc53c6506b2c4a30bd8b53b27677a59"
     },
     {
-      "path": "game/pilot.7808.1f8a6242efec.mjs",
-      "bytes": 47430,
-      "sha256": "bcfcd203e65ed8fd0231f233e34b67d461f594a2f3ac77531d821c4d33a22cc9"
+      "path": "game/pilot.7808.c3625af440ef.mjs",
+      "bytes": 47537,
+      "sha256": "5fb4211c3b4c62380092211406e48bf4f125983040d094272c0b7166d4bcc754"
     },
     {
-      "path": "game/pilot.7942.08d8b5535b6a.mjs",
-      "bytes": 81659,
-      "sha256": "c20c66be9973262201c0ec2405342eb8b3e3c059b572ad46ae3454720d371f96"
+      "path": "game/pilot.7942.85dc619088e0.mjs",
+      "bytes": 82002,
+      "sha256": "7524bfd39e571fa0dea04a70902e7b6a131052b7787b401edf4d7346257dac0d"
     },
     {
       "path": "game/pilot.7986.a93d1ce70a34.mjs",
@@ -682,14 +682,14 @@
       "sha256": "b8be5a5b64a0094824a2ce74e28cb671281c9c0a89dc22a1f62915ea05ab9dc7"
     },
     {
-      "path": "index.1.0.0.694aefa404937bfd.js",
+      "path": "index.1.0.0.2d59ff72bea4e410.js",
       "bytes": 20852,
-      "sha256": "346556512bc22487f5c609c7d718ef22233b1c5ce476a9ba00d6990194b9a866"
+      "sha256": "ccdafd574b9609c73d765719cf8fd18f178ea45c2bdc7e06bbe1f4b376ce1a33"
     },
     {
       "path": "manifest.json",
       "bytes": 512,
-      "sha256": "5161c0acf2ee0a4a812732e4c57b8342d16b5e937bf7f89c7bc0f0d52f9c5ef3"
+      "sha256": "89c882c68bcdd1fba1ca71ed17eb9f89759c343414490c18447ba62b37387236"
     },
     {
       "path": "notices/npm/@esotericsoftware/spine-core/LICENSE",
