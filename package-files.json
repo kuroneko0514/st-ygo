@@ -37,6 +37,11 @@
       "sha256": "2c1cb873202561719517db2348eae22fe6d95ab00f629bf3f71d5b7fc04704e4"
     },
     {
+      "path": "game/424.2fe171f85ef8a5a3.js",
+      "bytes": 17987244,
+      "sha256": "0880ff5cf94200d4338f203f325cfe51d3e9bf06a34246a368d8ac8b9abe8231"
+    },
+    {
       "path": "game/468.0655fc4af0204905.js",
       "bytes": 374546,
       "sha256": "14fbcd22f8c5773cf0135264a63b4a7b1615b3af7da2bdfa4d0a36ac46b35c67"
@@ -57,14 +62,9 @@
       "sha256": "7c4514e09faaf0ea8b4cbffa8dd1593d01f28a6a696b86cb952b0c849b221604"
     },
     {
-      "path": "game/606.51abdff222fa88b0.js",
-      "bytes": 17986951,
-      "sha256": "dcd66e597510c663c0e5abfb465a5ac3379b4a528c3fbfb246ce0e7d61337e3d"
-    },
-    {
-      "path": "game/893.e43d9e5ebbe079a4.js",
-      "bytes": 289891,
-      "sha256": "4e35139a1c544b8513f0b9796a197c9ee7aa709eb2462c2db1c1234705884dc4"
+      "path": "game/893.5bfb2b3e81072309.js",
+      "bytes": 292713,
+      "sha256": "e46c7f5b3cfcd6810c60e09837754e51947e9ed126a035b4cefd703bce9af77b"
     },
     {
       "path": "game/basis/basis_transcoder.js",
@@ -92,14 +92,14 @@
       "sha256": "6849b4e64842db5d5a83de975266bdac0624c6777f882a1c8660385869447535"
     },
     {
-      "path": "game/game.dd8ccdb5177faec9.js",
+      "path": "game/game.444b5d16875182b4.js",
       "bytes": 7361,
-      "sha256": "491902da64839441d965d8769e07991aa98ff2d9b68ae467c6384b192b7e1a5c"
+      "sha256": "d493dadb49f81100b8303a9bd76251a621a5140970dd58cd519f522754ee0314"
     },
     {
       "path": "game/index.html",
       "bytes": 1856,
-      "sha256": "1af7d706217beff054773338c7351e7d31c19e4d5535cb118544c96648ad2728"
+      "sha256": "74dda1574314fb0242068489fd70d44b7b612ff710a796fc3580ee9a41976e81"
     },
     {
       "path": "game/pilot.1053.38bc9f6a3658.mjs",
@@ -682,14 +682,14 @@
       "sha256": "b8be5a5b64a0094824a2ce74e28cb671281c9c0a89dc22a1f62915ea05ab9dc7"
     },
     {
-      "path": "index.1.0.0.0b88093571a082a5.js",
+      "path": "index.1.0.0.10b253bf62d09821.js",
       "bytes": 20852,
-      "sha256": "c411de3a4756e7954ff7f403f5cf5ec72838ef4d71ad886a7d30c13003fa0d9f"
+      "sha256": "ead70a2fc9dbdd6de0a566b0fc774b6c56bc8115d14db209c3479913d86f81c0"
     },
     {
       "path": "manifest.json",
       "bytes": 512,
-      "sha256": "196702f7788ebb9bf44220abe0ff44fdcee275ce51fd4cf778cc7cb507439ae7"
+      "sha256": "074549f5f07e9344e0a3e70fcb734733ff966f1262b3a5b6fc146167294258b3"
     },
     {
       "path": "notices/npm/@esotericsoftware/spine-core/LICENSE",
