@@ -19,7 +19,7 @@
     {
       "path": "build-info.json",
       "bytes": 772,
-      "sha256": "4ac72ddc01a212d76be941679b0e211a64acd6fd0f6ce0a27159dafb5be09d79"
+      "sha256": "3d64213d0fdcc892136654aa37e07d787911a41a82e349a436ef8ac03e1b833c"
     },
     {
       "path": "capability-contract.json",
@@ -682,14 +682,14 @@
       "sha256": "b8be5a5b64a0094824a2ce74e28cb671281c9c0a89dc22a1f62915ea05ab9dc7"
     },
     {
-      "path": "index.1.0.0.5e7038c7d0150fed.js",
-      "bytes": 33458,
-      "sha256": "ffa92765c659d8a9da98dab04cd88762054ee8c9f40b176ad959fc821519eee1"
+      "path": "index.1.0.0.ee6e4ef367482b4a.js",
+      "bytes": 33592,
+      "sha256": "4f59eb80655ff1b514de4b4882494038f3b18dc059cde40d0bccae2893039a05"
     },
     {
       "path": "manifest.json",
       "bytes": 512,
-      "sha256": "534b2b45b87f66b24ec5c00e0e538b4791500893198d18ab7d30ddb32cbd7966"
+      "sha256": "26108d00867da980fb55267d4320671dc90fcf0119d47134e30c930631a69a34"
     },
     {
       "path": "notices/npm/@esotericsoftware/spine-core/LICENSE",
@@ -762,9 +762,9 @@
       "sha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
     },
     {
-      "path": "style.1.0.0.4977f0db45752e21.css",
-      "bytes": 5014,
-      "sha256": "4977f0db45752e2138e20486885501378189d782fa2e44d52eb6653bfd9925b6"
+      "path": "style.1.0.0.a7c8b4625dbaec82.css",
+      "bytes": 5973,
+      "sha256": "a7c8b4625dbaec82b2b65e79fa76b6e2b6811573c7c4bd67b848a5395bdc1c0a"
     },
     {
       "path": "ygo-duel-card.regex.json",
