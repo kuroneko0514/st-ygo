@@ -19,7 +19,7 @@
     {
       "path": "build-info.json",
       "bytes": 772,
-      "sha256": "e72e7a0ab1a2d9f6a569f15ea854264e97a36390317d23200687974df4c02342"
+      "sha256": "4ac72ddc01a212d76be941679b0e211a64acd6fd0f6ce0a27159dafb5be09d79"
     },
     {
       "path": "capability-contract.json",
@@ -682,14 +682,14 @@
       "sha256": "b8be5a5b64a0094824a2ce74e28cb671281c9c0a89dc22a1f62915ea05ab9dc7"
     },
     {
-      "path": "index.1.0.0.1385fadafd068ee4.js",
-      "bytes": 33399,
-      "sha256": "ab062213dfd24f03de26f4c20294badb1cde0a40680843ec58cd8579f88b98bd"
+      "path": "index.1.0.0.5e7038c7d0150fed.js",
+      "bytes": 33458,
+      "sha256": "ffa92765c659d8a9da98dab04cd88762054ee8c9f40b176ad959fc821519eee1"
     },
     {
       "path": "manifest.json",
       "bytes": 512,
-      "sha256": "9131f29d131d8133ed0e74f964e2b410293aec94983b02bdd5ce256cb7cc94bb"
+      "sha256": "534b2b45b87f66b24ec5c00e0e538b4791500893198d18ab7d30ddb32cbd7966"
     },
     {
       "path": "notices/npm/@esotericsoftware/spine-core/LICENSE",
