@@ -1,8 +1,8 @@
 {
   "schema": "mdpro3-extension-build-1",
   "extensionVersion": "1.0.0",
-  "buildId": "6c13b396951d2f8e",
-  "builtAt": "2027-01-02T00:11:08Z",
+  "buildId": "7e912006139169c7",
+  "builtAt": "2027-01-02T03:31:24Z",
   "programVersion": "mdpro3-w14-pilot85",
   "resourceVersion": "w15-ktx2-90b1181e79ca459165add3c5",
   "aiRuntime": "ts-pilot",
@@ -16,10 +16,14 @@
   "realHostAccepted": false,
   "mobileAccepted": false,
   "prerelease": {
-    "version": "ygopro-super-pre-29.27",
-    "sha256": "a1437f44fbe071a6d43e5544b0317b96890a34651adc0cb4a4f373693b26752b",
-    "cards": 148,
+    "version": "ocg-20261231+superpre-31.1",
+    "sha256": "c2fdd970c896dfbbb80d5e341640b7b7b46d109a7f9bbeba2a25d03fc9a975e7",
+    "cards": 509,
     "ruleCodeCards": {
+      "19832229": 1295111,
+      "30933452": 67712104,
+      "59128241": 41463181,
+      "101308069": 17655904,
       "101307048": 41463181,
       "101307062": 1295111
     }
